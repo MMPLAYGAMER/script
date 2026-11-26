@@ -1,0 +1,92 @@
+{
+    "info": {
+        "name": {
+            "default": "Example",
+            "matchQueue": []
+        },
+        "author": {
+            "default": "Koch",
+            "matchQueue": []
+        },
+        "description": {
+            "default": "",
+            "matchQueue": []
+        },
+        "versionCode": 0,
+        "versionName": "1.0"
+    },
+    "layers": [
+        {
+            "name": "2",
+            "uuid": "8d00bd5834f7",
+            "hide": false,
+            "visibilityType": "always",
+            "normalButtons": [
+                {
+                    "text": {
+                        "default": "Tab",
+                        "matchQueue": []
+                    },
+                    "uuid": "1301cd0663d3447c85",
+                    "position": {
+                        "x": 4932,
+                        "y": 2289
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 3459,
+                        "heightPercentage": 1311,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "visibilityType": "always",
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "Pug",
+                        "matchQueue": []
+                    },
+                    "uuid": "04d8139330ba444db7",
+                    "position": {
+                        "x": 7682,
+                        "y": 8457
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 1229,
+                        "heightPercentage": 1229,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "visibilityType": "always",
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                }
+            ]
+        },
+        {
+            "name": "1",
+            "uuid": "845f84f1b2da",
+            "hide": false,
+            "visibilityType": "always",
+            "joystickButtons": [
+                {
+                    "uuid": "80b48b8461604340b9",
+                    "position": {
+                        "x": 1134,
+                        "y": 8159
+                    }
+                }
+            ]
+        }
+    ],
+    "editorVersion": 12
+}
