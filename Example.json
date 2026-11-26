@@ -89,6 +89,38 @@
             "uuid": "845f84f1b2da",
             "hide": false,
             "visibilityType": "always",
+            "normalButtons": [
+                {
+                    "text": {
+                        "default": "TEST",
+                        "matchQueue": []
+                    },
+                    "uuid": "b225afdf3eb54de0a4",
+                    "position": {
+                        "x": 7748,
+                        "y": 957
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 500,
+                        "heightPercentage": 3213,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_W"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                }
+            ],
             "joystickButtons": [
                 {
                     "uuid": "80b48b8461604340b9",
